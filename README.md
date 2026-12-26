@@ -4,7 +4,7 @@
 
 En AI-agent, der læser en søgeterm-rapport fra Google Ads, finder spild og foreslår negative søgeord med begrundelse og beregnet besparelse.
 
-Bygget af Jacqueline Petersen, [MarketingPro.dk](https://marketingpro.dk). Dataene er opdigtede og handler om en fiktiv SaaS-virksomhed, Planfjord.
+Bygget af Jacqueline Petersen, [MarketingPro.dk](https://marketingpro.dk). Dataene er simulerede testdata for en fiktiv SaaS-virksomhed, Planfjord.
 
 ## Idéen: koden regner, AI'en vurderer
 
@@ -49,7 +49,7 @@ Claudes vurdering gemmes i `vurdering.json`, så næste kørsel er gratis.
 
 An AI agent that reads a Google Ads search terms report, finds wasted spend and suggests negative keywords with reasoning and calculated savings.
 
-Built by Jacqueline Petersen, [MarketingPro.dk](https://marketingpro.dk). The data is fictional and describes an invented SaaS company, Planfjord.
+Built by Jacqueline Petersen, [MarketingPro.dk](https://marketingpro.dk). The data is simulated test data for a fictional SaaS company, Planfjord.
 
 **The principle:** the code does the maths and the hard rules (protected terms, conflict checks), Claude judges intent and funnel stage (TOFU, MOFU, BOFU), the business rules live in `forretning.md`, and a human decides the unclear cases.
 
